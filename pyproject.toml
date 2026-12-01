@@ -6,12 +6,15 @@ readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
     "ipykernel>=7.4.0",
+    "lime>=0.2.0.1",
     "matplotlib>=3.11.2",
     "numpy>=2.5.4",
     "pandas>=1.0.0",
     "scikit-learn>=1.9.1",
     "scipy>=1.18.1",
     "seaborn>=0.13.2",
+    "shap>=0.54.1",
     "ucimlrepo>=0.0.7",
     "xgboost>=3.4.1",
+    "alepython @ git+https://github.com/MaximeJumelle/ALEPython.git@dev",
 ]
